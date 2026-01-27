@@ -21,6 +21,9 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-blue.svg">
   </a>
+  <a href="https://saarst.github.io/appreciate-the-view-website/">
+    <img src="https://img.shields.io/badge/Project-Page-green.svg">
+  </a>
 </p>
 
 ## 🔭 Overview
