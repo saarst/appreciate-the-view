@@ -19,12 +19,12 @@
   </a>
 </p>
 
-This pipeline generates the view-consistency triplet dataset used to train and
+This pipeline generates the valid/invalid triplet dataset used to train and
 evaluate **PRISM** ($D_\text{PRISM}$ and $MMD_\text{PRISM}$).
 Given a set of 3D objects from [Google Scanned Objects](https://app.gazebosim.org/GoogleResearch/fuel/collections/Google%20Scanned%20Objects),
 it renders multi-view images, computes visibility masks via PyTorch3D, and
-produces positive/negative inpainted views using FLUX ControlNet — all driven
-by a single JSON config.
+produces valid (positive) and invalid (negative) inpainted views using FLUX
+ControlNet — all driven by a single JSON config.
 
 ## Pipeline Overview
 
@@ -146,9 +146,8 @@ Delete `.checkpoint.json` to force a full re-run.
 
 ## Notes
 
-- **GPU required.** Inpainting downloads FLUX weights from Hugging Face on first run.
-- The FLUX model loads once and is reused across all seeds and categories.
-- Review upstream model licenses before publishing generated assets (see [LICENSE_NOTE.md](LICENSE_NOTE.md)).
+- **GPU required.** Tested with NVIDIA A40 + CUDA 12.1. If your setup differs, adjust `setup/install_pytorch3d_cu121_uv.sh` accordingly.
+- Review upstream licenses before publishing generated assets or the dataset itself — see [LICENSE_NOTE.md](LICENSE_NOTE.md).
 
 ## Acknowledgements
 
