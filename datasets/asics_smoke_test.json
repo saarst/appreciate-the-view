@@ -1,0 +1,33 @@
+{
+  "name": "asics_smoke_test",
+  "source_dataset": "Google Scanned Objects",
+  "objects": [
+    "ASICS_GELAce_Pro_Pearl_WhitePink"
+  ],
+  "render": {
+    "num_views": 16,
+    "elevation_deg": 30.0,
+    "distance": 1.85,
+    "lens": 35.0,
+    "sensor_width": 32.0,
+    "resolution": 576
+  },
+  "masks": {
+    "resolution": 512,
+    "dilation_kernel": 20,
+    "close_kernel": 4,
+    "open_kernel": 10
+  },
+  "inpaint": {
+    "size": 768,
+    "seeds": [45],
+    "categories": ["positives", "negatives"],
+    "source_angles": [0, 8],
+    "angle_offsets": [2, 4],
+    "strength": 0.85,
+    "guidance_scale": 3.5,
+    "true_guidance_scale": 1.0,
+    "num_inference_steps": 8,
+    "mask_percent_min": 0.05
+  }
+}
